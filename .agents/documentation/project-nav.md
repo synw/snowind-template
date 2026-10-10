@@ -4,11 +4,7 @@
 
 ## 1. Project Overview
 
-| Repo | Path | Purpose |
-|------|------|---------|
-| snowind-template | `/` | Vue 3 + TypeScript SPA starter with Tailwind CSS v4 theming, and AI streaming |
-
-**Description**: A starter template for [Snowind](https://github.com/synw/snowind) — a Vue 3 SPA with 12 color themes, Tailwind CSS v4, mobile-responsive layout, and real-time AI inference streaming.
+**Description**: A starter template for [Snowind](https://github.com/synw/snowind) — a Vue 3 SPA with 12 color themes, Tailwind CSS v4, mobile-responsive layout, and real-time AI inference streaming. The repo/module table lives in `AGENTS.md`; per-module key files/types are detailed in §4 Packages/Modules below.
 
 ## 2. Architecture Principles
 
@@ -202,24 +198,7 @@ import { stream, nodes, srv } from '@/services/inference';
 // srv provides AI client hooks
 ```
 
-## 10. Navigation Quick Reference
-
-| Task | Go To |
-|------|-------|
-| Add a new page | `src/router.ts` + `src/views/` |
-| Change theme colors | `src/scss/<theme>.scss` |
-| Add new theme or semantic color (how-to) | `.agents/documentation/css-system-guide.md` (§5 / §6) |
-| Modify header layout | `src/components/TheHeader.vue`, `TheHeaderMain.vue` |
-| Add mobile menu item | `src/components/TheHeader.vue` (mobile-menu slot) |
-| Toggle dark/light mode | `src/state.ts` → `user.toggleDarkMode()` |
-| Change default theme | `src/state.ts` → `store.value.theme` initial value |
-| Update build config | `vite.config.mts` |
-| Add new icon | `src/widgets/icons/` |
-| View style guide demo | Navigate to `/styleguide` in dev mode |
-| Add AI streaming component | `src/services/inference.ts` + `src/components/EditAiComponent.vue` |
-| Browse the UI component kit / design system | `src/vibe/components/` (StyleGuide demo at `src/vibe/widgets/StyleGuide.vue`) |
-
-## 11. Documentation Links
+## 10. Documentation Links
 
 - **Project README**: `/README.md`
 - **Package.json**: `/package.json` (dependencies, scripts)
@@ -229,7 +208,7 @@ import { stream, nodes, srv } from '@/services/inference';
 - **License**: `/LICENSE`
 - **CSS System Guide**: `.agents/documentation/css-system-guide.md` (Tailwind v4 + semantic colors internals, theming & dark mode patterns, extending with new colors/themes)
 
-## 12. Key Conventions & Patterns
+## 11. Key Conventions & Patterns
 
 | Convention | Detail |
 |------------|--------|
@@ -244,7 +223,7 @@ import { stream, nodes, srv } from '@/services/inference';
 | Dark mode toggle | `user.toggleDarkMode()` from `@snowind/state` |
 | Build output | `dist/` directory |
 
-## 13. Styling & Colors
+## 12. Styling & Colors
 
 - **Tailwind Semantic Colors**: Use `.agents/documentation/colors.md` for the complete cheat sheet
 - **Color Classes**: `prim`, `sec`, `ter`, `success`, `warning`, `danger`, `info`, `background`, `light` (l1), `semilight` (l2), `lighter` (l3), `superlight` (l4)

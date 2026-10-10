@@ -1,7 +1,7 @@
 # Snowind Template
 
 ## Summary
-Vue 3 + TypeScript SPA starter template with multi-theme support, Tailwind CSS v4, and AI inference streaming.
+Root module for the Snowind Template: application source in `src/` — layout, routing, state, theming, the `vibe` component kit, and AI streaming service.
 
 ## Dependencies
 - `vue` (3.5.40) — Core framework
@@ -67,12 +67,4 @@ _N/A — This is the root project._
 - See `src/views/` — Page-level components (home, page, styleguide)
 - See `src/services/` — Business logic composables (mobile_menu, inference)
 - See `src/scss/` — 12 theme SCSS files + main.scss aggregator
-- See `src/vibe/` — New UI component kit / design system (12 `Sw-*` components + StyleGuide widget); see module section above
-
-## Documentation
-- `.agents/documentation/decision-tree.md` — Quick guide: find the right doc for your task
-- `.agents/documentation/project-overview.md` — Concise project overview
-- `.agents/documentation/project-nav.md` — Detailed navigation map
-- `.agents/documentation/colors.md` — Tailwind semantic colors cheat sheet
-- `.agents/documentation/css-system-guide.md` — CSS system guide (theming architecture, dark mode, adding new colors/themes)
-- `AGENTS.md` — Project conventions and quick start
+- See `src/vibe/` — UI component kit / design system (12 `Sw-*` components + StyleGuide widget); see module section above

@@ -7,31 +7,29 @@ A Vue 3 + TypeScript starter template with multi-theme support, Tailwind CSS v4,
 
 | Repo | Path | Purpose |
 |------|------|---------|
-| snowind-template | `/` | Vue 3 + TypeScript SPA starter with Tailwind CSS theming |
-
-## Conventions (for AI Agents)
-
-- **Composition API First**: All components use `<script setup lang="ts">` — no Options API
-- **Theme-Driven Styling**: CSS custom properties per theme (`--prim-*`, `--sec-*`, etc.) applied via `theme-<name>` class on `<html>`; themes live in `src/scss/`
-- **Path Alias `@/`**: Resolves to `/src/` — configured in both `vite.config.mts` and `tsconfig.json`
-- **Router-Based Navigation**: vue-router with dynamic imports for code splitting; each route has `meta.title` for document title
-- **State via Composition**: Reactive state via `@snowind/state` (User, useScreenSize) and `@vueuse/core` (useStorage); no Vuex/Pinia
+| snowind-template | `/` | Vue 3 + TypeScript SPA starter with Tailwind CSS theming and AI streaming |
 
 ## Quick Start for AI Agents
 
-1. Read `.agents/documentation/decision-tree.md` to find the right doc for your task
-2. Read `.agents/documentation/project-overview.md` for high-level context
-3. Read `.agents/documentation/colors.md` for Tailwind semantic color cheat sheet
-4. Read `.agents/documentation/css-system-guide.md` for how the CSS/theming system works and how to extend it
-5. Read `.agents/documentation/project-nav.md` for detailed navigation and dependency graph
-6. Read `.agents/documentation/codebase-summary.md` for structured technical summary
+1. Read `.agents/documentation/decision-tree.md` — the router: it tells you exactly which doc or source file your task needs.
+2. Most tasks end here: go straight to the listed source files. Do not load every doc.
+3. Load additional docs only when needed:
+   - `.agents/documentation/project-overview.md` — only for conceptual context
+   - `.agents/documentation/codebase-summary.md` — only for entry points, key files, and architecture detail
+   - `.agents/documentation/project-nav.md` — only for deep reference (routes, conventions, snippets)
+
+## Conventions
+
+→ See `.agents/documentation/project-nav.md` § Key Conventions & Patterns (single source of truth).
 
 ## Documentation
 
-- `.agents/documentation/decision-tree.md` — Quick guide: find the right doc for your task
-- `.agents/documentation/codebase-summary.md` — Top-level codebase summary (structured, machine-readable)
-- `.agents/documentation/project-overview.md` — Concise project overview (~1 page)
-- `.agents/documentation/project-nav.md` — Detailed navigation map with dependency graph
-- `.agents/documentation/colors.md` — Tailwind semantic colors cheat sheet (prim, sec, ter, success, warning, danger, info, etc.)
-- `.agents/documentation/css-system-guide.md` — CSS system guide: Tailwind v4 + semantic-colors plugin internals, theming & dark mode patterns, how to add new colors/themes
+- `decision-tree.md` — Router: task → doc/file map
+- `project-overview.md` — Concise context (~1 page)
+- `project-nav.md` — Canonical deep reference (conventions, snippets, maps)
+- `codebase-summary.md` — Machine-readable summary of this module
+- `colors.md` — Tailwind semantic colors cheat sheet
+- `css-system-guide.md` — CSS system guide: Tailwind v4 + semantic-colors internals, theming & dark mode patterns
 - `src/` — Application source root (see codebase-summary.md for module breakdown)
+
+Use this documentation to navigate the project, starting with `.agents/documentation/decision-tree.md`.

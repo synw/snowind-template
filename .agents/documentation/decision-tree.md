@@ -1,24 +1,25 @@
 # Documentation Decision Tree
 
-> Quick guide: What to read based on your task
+> Quick guide: What to read based on your task.
+> For most tasks this file alone is enough — follow the path and open the source file directly.
 
 ## I need to understand the project
 
 - High-level overview → `.agents/documentation/project-overview.md`
-- Full navigation map → `.agents/documentation/project-nav.md`
-- Structured summary → `.agents/documentation/codebase-summary.md`
+- Full navigation map & deep reference → `.agents/documentation/project-nav.md`
+- Structured technical summary → `.agents/documentation/codebase-summary.md`
 
 ## I need to work on a specific module
 
 | Module | Go To |
 |--------|-------|
-| App shell & layout | `src/App.vue` + `.agents/documentation/codebase-summary.md` |
-| Routing | `src/router.ts` + `.agents/documentation/codebase-summary.md` |
-| State management | `src/state.ts` + `.agents/documentation/codebase-summary.md` |
-| Theme switching | `src/scss/` + `.agents/documentation/codebase-summary.md` |
-| Mobile menu | `src/services/mobile_menu.ts` + `.agents/documentation/codebase-summary.md` |
-| AI inference/streaming | `src/services/inference.ts` + `.agents/documentation/codebase-summary.md` |
-| UI component kit (`Sw-*`) | `src/vibe/components/` + `.agents/documentation/codebase-summary.md` |
+| App shell & layout | `src/App.vue` |
+| Routing | `src/router.ts` |
+| State management | `src/state.ts` |
+| Theme switching | `src/scss/` |
+| Mobile menu | `src/services/mobile_menu.ts` |
+| AI inference/streaming | `src/services/inference.ts` |
+| UI component kit (`Sw-*`) | `src/vibe/components/` |
 
 ## I need to use Tailwind semantic colors
 
@@ -54,11 +55,4 @@
 | Add new icon | `src/widgets/icons/` |
 | View style guide demo | Navigate to `/styleguide` in dev mode |
 
-## Conventions
-
-- All components use `<script setup lang="ts">` (Composition API)
-- Path alias `@/` → `/src/`
-- Themes applied as `theme-<name>` class on `<html>` element
-- CSS variables follow `--<role>-<mode>-bg/txt` pattern
-
-→ See `AGENTS.md` for full conventions summary.
+→ Conventions & patterns: `.agents/documentation/project-nav.md` § Key Conventions & Patterns.
