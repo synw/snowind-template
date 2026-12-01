@@ -4,7 +4,7 @@
 
 ## 1. Project Overview
 
-**Description**: A starter template for [Snowind](https://github.com/synw/snowind) — a Vue 3 SPA with 12 color themes, Tailwind CSS v4, mobile-responsive layout, and real-time AI inference streaming. The repo/module table lives in `AGENTS.md`; per-module key files/types are detailed in §4 Packages/Modules below.
+**Description**: A starter template for [Snowind](https://github.com/synw/snowind) — a Vue 3 SPA with 12 color themes, Tailwind CSS v4, mobile-responsive layout. The repo/module table lives in `AGENTS.md`; per-module key files/types are detailed in §4 Packages/Modules below.
 
 ## 2. Architecture Principles
 
@@ -16,7 +16,6 @@
 | Router-Based Navigation | vue-router with dynamic imports for code splitting | `src/router.ts` |
 | State via Composition | Reactive state in composables and `@snowind/state` | `src/state.ts`, `src/services/*.ts` |
 | Slot-Based Layout | `TheHeader` composes `TheHeaderMain` with named slots | `src/components/TheHeader.vue`, `TheHeaderMain.vue` |
-| AI Streaming | Real-time token streaming with markdown rendering | `src/services/inference.ts`, `markstream-vue` |
 
 ## 3. Dependency Graph
 
@@ -43,12 +42,11 @@
        │
        ▼
 ┌──────────────────────────────────────────────────────────┐
-│              @agent-smith/server + wscli                 │
-│              markstream-vue (AI streaming)               │
+│               @agent-smith/server (bin server)          │
 └──────────────────────────────────────────────────────────┘
 ```
 
-**Prose**: Vite builds the project using Vue and Tailwind plugins. Vue 3 is the core framework with vue-router for navigation. `@snowind/state` provides shared composables (`User`, `useScreenSize`). Themes are SCSS files that override CSS custom properties on `.theme-*` classes applied to `<html>`. AI streaming uses `@agent-smith/server` and `markstream-vue` for real-time markdown rendering.
+**Prose**: Vite builds the project using Vue and Tailwind plugins. Vue 3 is the core framework with vue-router for navigation. `@snowind/state` provides shared composables (`User`, `useScreenSize`). Themes are SCSS files that override CSS custom properties on `.theme-*` classes applied to `<html>`.
 
 ## 4. Packages/Modules
 
@@ -58,7 +56,7 @@
 
 ### `components/` — Reusable UI components
 - **Purpose**: Shared Vue components used across views
-- **Key files**: `TheHeader.vue`, `TheFooter.vue`, `TheMobileMenu.vue`, `TheHeaderMain.vue`, `ThemeSwitcher.vue`, `HelloWorld.vue`, `EditAiComponent.vue`
+- **Key files**: `TheHeader.vue`, `TheFooter.vue`, `TheMobileMenu.vue`, `TheHeaderMain.vue`, `ThemeSwitcher.vue`, `HelloWorld.vue`
 - **Key types/classes**: None (all Vue SFCs)
 
 ### `vibe/` — UI Component Kit (design system)
@@ -72,8 +70,8 @@
 
 ### `services/` — Business logic & utilities
 - **Purpose**: Standalone composables and services
-- **Key files**: `mobile_menu.ts`, `inference.ts`, `str.ts`
-- **Key types/classes**: `useMobileMenu(router?, autoclose?)` → `{isVisible, forceCloseMenu, closeMenu, toggleMenu, hideMenu, link}`; AI streaming hooks (`onTurnStart`, `onToken`, `onThinkingToken`); string utilities (`humanize`, `humanizeNumber`, `formatDuration`)
+- **Key files**: `mobile_menu.ts`, `str.ts`
+- **Key types/classes**: `useMobileMenu(router?, autoclose?)` → `{isVisible, forceCloseMenu, closeMenu, toggleMenu, hideMenu, link}`; string utilities (`humanize`, `humanizeNumber`, `formatDuration`)
 
 ### `widgets/icons/` — Icon SVG components
 - **Purpose**: Inline SVG icon components
@@ -95,8 +93,7 @@
 
 | Endpoint | Description | Key File |
 |----------|-------------|----------|
-| AI Inference Server | WebSocket-based AI inference streaming | `src/server.ts`, `@agent-smith/server` |
-| Client Features | AI client hooks for token/streaming events | `src/services/inference.ts`, `@agent-smith/wscli` |
+| Bin Server | TypeScript bin entry using `@agent-smith/server` (`buildserver` / `server` / `local` scripts) | `src/bin/index.ts`, `@agent-smith/server` |
 
 ## 6. Plugins/Extensions
 
@@ -125,7 +122,6 @@
 | `TheFooter` | Page footer | N/A | `App.vue` |
 | `ThemeSwitcher` | Theme dropdown selector | N/A | `TheHeader` |
 | `HelloWorld` | Demo counter component | `msg: String` | `PageView.vue` |
-| `EditAiComponent` | AI streaming editor | N/A | `StyleGuideView.vue` |
 | `Sw-*` (vibe kit) | Form & feedback components (input, number, textarea, switch, popover, tooltip, tree, listbox, ifta-label, toast, notification, confirm) | `modelValue`/slots; composable APIs (`toast`, `addNotification`, `requireConfirmation`) | `src/vibe/components/` |
 
 ### Themes (12 total)
@@ -187,15 +183,6 @@ const mobileMenu = useMobileMenu(router, autoclose = true);
 mobileMenu.toggleMenu();  // Toggle visibility
 mobileMenu.hideMenu();    // Close menu
 mobileMenu.link('/path'); // Navigate and close
-```
-
-### AI Streaming
-```ts
-// src/services/inference.ts
-import { stream, nodes, srv } from '@/services/inference';
-// stream.value contains raw markdown text
-// nodes.value contains parsed markdown structure
-// srv provides AI client hooks
 ```
 
 ## 10. Documentation Links

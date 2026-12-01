@@ -1,7 +1,7 @@
 # Snowind Template
 
 ## Summary
-Root module for the Snowind Template: application source in `src/` — layout, routing, state, theming, the `vibe` component kit, and AI streaming service.
+Root module for the Snowind Template: application source in `src/` — layout, routing, state, theming, the `vibe` component kit.
 
 ## Dependencies
 - `vue` (3.5.40) — Core framework
@@ -9,8 +9,7 @@ Root module for the Snowind Template: application source in `src/` — layout, r
 - `tailwindcss` (4.3.3) + `@tailwindcss/vite` — Utility CSS framework
 - `@snowind/state` — Shared composables (User, useScreenSize)
 - `@vueuse/core` — Vue composition utilities (useStorage)
-- `@agent-smith/server` + `@agent-smith/wscli` — AI inference server/client
-- `markstream-vue` — Streaming markdown rendering
+- `@agent-smith/server` — AI inference server (bin entry)
 - `sass` — SCSS compilation for themes
 
 ## Used By
@@ -60,11 +59,10 @@ _N/A — This is the root project._
 - **Layout Shell**: App.vue wraps content in fixed header (4rem), mobile menu overlay, scrollable main area, and footer
 - **Theme System**: 12 SCSS theme files define CSS custom properties; `theme-<name>` class on `<html>` switches themes
 - **Service Layer**: Standalone composables (`useMobileMenu`) provide reusable business logic
-- **Streaming AI**: `src/services/inference.ts` connects to `@agent-smith/server` for real-time token streaming and markdown rendering
 
 ## Related
 - See `src/components/` — UI component library (header, footer, theme switcher, icons)
 - See `src/views/` — Page-level components (home, page, styleguide)
-- See `src/services/` — Business logic composables (mobile_menu, inference)
+- See `src/services/` — Business logic composables (mobile_menu, str)
 - See `src/scss/` — 12 theme SCSS files + main.scss aggregator
 - See `src/vibe/` — UI component kit / design system (12 `Sw-*` components + StyleGuide widget); see module section above

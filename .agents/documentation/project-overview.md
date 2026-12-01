@@ -8,7 +8,7 @@
 
 ## What is Snowind Template?
 
-A Vue 3 + TypeScript single-page application starter template for [Snowind](https://github.com/synw/snowind). It provides a complete foundation with multi-theme support (12 themes), Tailwind CSS v4 utility classes, mobile-responsive layout, and AI inference streaming integration via `@agent-smith` packages.
+A Vue 3 + TypeScript single-page application starter template for [Snowind](https://github.com/synw/snowind). It provides a complete foundation with multi-theme support (12 themes), Tailwind CSS v4 utility classes, mobile-responsive layout.
 
 ---
 
@@ -16,7 +16,6 @@ A Vue 3 + TypeScript single-page application starter template for [Snowind](http
 
 - **Multi-Theme System** — 12 color themes (light + dark) using CSS custom properties; theme switching persisted in localStorage
 - **Mobile-Responsive Layout** — Adaptive header with mobile slide-in menu, responsive breakpoints via `useScreenSize()`
-- **AI Streaming Integration** — Real-time markdown streaming from AI inference service (`@agent-smith/server`, `markstream-vue`)
 - **Composition API State** — Reactive state management via `@snowind/state` and `@vueuse/core` (no Vuex/Pinia)
 
 ---

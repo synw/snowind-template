@@ -18,7 +18,6 @@
 | State management | `src/state.ts` |
 | Theme switching | `src/scss/` |
 | Mobile menu | `src/services/mobile_menu.ts` |
-| AI inference/streaming | `src/services/inference.ts` |
 | UI component kit (`Sw-*`) | `src/vibe/components/` |
 
 ## I need to use Tailwind semantic colors

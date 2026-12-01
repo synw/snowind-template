@@ -7,7 +7,7 @@ A Vue 3 + TypeScript starter template with multi-theme support, Tailwind CSS v4,
 
 | Repo | Path | Purpose |
 |------|------|---------|
-| snowind-template | `/` | Vue 3 + TypeScript SPA starter with Tailwind CSS theming and AI streaming |
+| snowind-template | `/` | Vue 3 + TypeScript SPA starter with Tailwind CSS theming |
 
 ## Quick Start for AI Agents
 

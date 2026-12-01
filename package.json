@@ -13,16 +13,13 @@
   "type": "module",
   "dependencies": {
     "@agent-smith/server": "^0.2.1",
-    "@agent-smith/wscli": "^0.0.8",
     "@snowind/state": "^0.2.0",
     "@tailwindcss/vite": "^4.3.3",
     "@vueuse/core": "^14.3.0",
-    "markstream-vue": "^1.0.7-beta.3",
     "vue": "3.5.40",
     "vue-router": "5.2.0"
   },
   "devDependencies": {
-    "@agent-smith/types": "^0.0.8",
     "@tailwindcss/forms": "^0.5.11",
     "@vitejs/plugin-vue": "6.0.8",
     "@vue/compiler-sfc": "3.5.40",

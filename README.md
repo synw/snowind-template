@@ -1,6 +1,6 @@
 # Snowind Template
 
-A ready-to-use [Vue 3](https://vuejs.org/) + [Tailwind CSS v4](https://tailwindcss.com/) template with multi-theme support and AI inference streaming. Part of the [Snowind](https://github.com/synw/snowind) project.
+A ready-to-use [Vue 3](https://vuejs.org/) + [Tailwind CSS v4](https://tailwindcss.com/) template with multi-theme support. Part of the [Snowind](https://github.com/synw/snowind) project.
 
 ![Landing Page](docs/landing-page.png)
 
@@ -12,7 +12,6 @@ A ready-to-use [Vue 3](https://vuejs.org/) + [Tailwind CSS v4](https://tailwindc
 - 📱 **Mobile-responsive layout** — fixed header, collapsible mobile menu, scrollable content area, footer
 - 🧭 **Client-side routing** — vue-router with dynamic imports and automatic document titles
 - 🧩 **UI component kit** — a `Sw-*` design-system library (inputs, textarea, switch, popover, tooltip, tree, toast, notification, …)
-- 🧠 **AI inference streaming** — real-time token streaming to markdown rendering via [Agent Smith](https://github.com/lynxai-team/agent-smith) and `markstream-vue`
 
 ## Documentation
 
